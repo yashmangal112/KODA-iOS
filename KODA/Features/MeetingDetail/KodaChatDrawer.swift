@@ -167,7 +167,7 @@ struct KodaChatDrawer: View {
                                 let enabled = !inputText.trimmingCharacters(in: .whitespaces).isEmpty
                                 Image(systemName: "paperplane.fill")
                                     .font(.system(size: 16, weight: .semibold))
-                                    .foregroundStyle(enabled ? KodaColors.orangeDark : KodaColors.onSurfaceVariantSoft)
+                                    .foregroundStyle(enabled ? Color.white : KodaColors.onSurfaceVariantSoft)
                                     .frame(width: 42, height: 42)
                                     .background(enabled ? KodaColors.brandOrange : KodaColors.surfaceHigh)
                                     .clipShape(Circle())
@@ -203,6 +203,7 @@ struct KodaChatDrawer: View {
             }
             .animation(.spring(response: 0.36, dampingFraction: 0.84), value: drawerState)
         }
+        .allowsHitTesting(drawerState != .closed)
         .onChange(of: pendingPrompt) { _, newValue in
             guard let prompt = newValue, !prompt.isEmpty else { return }
             pendingPrompt = nil

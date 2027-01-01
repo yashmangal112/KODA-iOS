@@ -71,6 +71,7 @@ struct MeetingOptionsOverlay: View {
                 .transition(.scale(scale: 0.85, anchor: .topTrailing).combined(with: .opacity))
             }
         }
+        .allowsHitTesting(isPresented)
         .animation(.spring(response: 0.25, dampingFraction: 0.8), value: isPresented)
     }
 
@@ -240,16 +241,16 @@ struct EditMeetingSheet: View {
                         } label: {
                             Group {
                                 if isSaving {
-                                    ProgressView().tint(KodaColors.orangeDark)
+                                    ProgressView().tint(.white)
                                 } else {
                                     Text("Save changes")
                                         .font(KodaFont.bold(15))
-                                        .foregroundStyle(KodaColors.orangeDark)
+                                        .foregroundStyle(.white)
                                 }
                             }
                             .frame(maxWidth: .infinity)
                             .frame(height: 52)
-                            .background(KodaColors.brandOrange)
+                            .background(KodaColors.orangeGradient)
                             .clipShape(RoundedRectangle(cornerRadius: 12))
                             .shadow(color: KodaColors.brandOrange.opacity(0.36), radius: 14)
                         }

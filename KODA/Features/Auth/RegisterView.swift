@@ -21,17 +21,7 @@ struct RegisterView: View {
     private let authService = AuthService()
 
     var body: some View {
-        ZStack {
-            KodaColors.background.ignoresSafeArea()
-
-            Circle()
-                .fill(KodaColors.brandOrange.opacity(0.04))
-                .frame(width: 380, height: 380)
-                .offset(y: 360)
-                .blur(radius: 30)
-                .allowsHitTesting(false)
-
-            VStack(spacing: 0) {
+        VStack(spacing: 0) {
                 // Header bar
                 HStack {
                     Spacer()
@@ -117,18 +107,18 @@ struct RegisterView: View {
                                 Group {
                                     if isLoading {
                                         KodaDotsLoader(
-                                            activeColor: KodaColors.buttonTextDark,
-                                            inactiveColor: KodaColors.orangeDark.opacity(0.35)
+                                            activeColor: Color.white,
+                                            inactiveColor: Color.white.opacity(0.35)
                                         )
                                     } else {
                                         Text("Create Account")
                                             .font(KodaFont.semiBold(17))
-                                            .foregroundStyle(KodaColors.buttonTextDark)
+                                            .foregroundStyle(.white)
                                     }
                                 }
                                 .frame(maxWidth: .infinity)
                                 .frame(height: 56)
-                                .background(KodaColors.brandOrange)
+                                .background(KodaColors.orangeGradient)
                                 .clipShape(RoundedRectangle(cornerRadius: KodaRadii.button))
                                 .shadow(color: KodaColors.brandOrange.opacity(0.32), radius: 18)
                             }
@@ -174,9 +164,24 @@ struct RegisterView: View {
                         .padding(.bottom, 28)
                     }
                     .padding(.horizontal, KodaSpacing.pageMargin)
-                }
-                .scrollDismissesKeyboard(.interactively)
+                .frame(maxWidth: .infinity)
             }
+            .scrollBounceBehavior(.always)
+            .scrollDismissesKeyboard(.interactively)
+            .frame(maxWidth: .infinity, maxHeight: .infinity)
+        }
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .background {
+            ZStack {
+                KodaColors.background
+                Circle()
+                    .fill(KodaColors.brandOrange.opacity(0.06))
+                    .frame(width: 360, height: 360)
+                    .offset(y: 340)
+                    .blur(radius: 40)
+            }
+            .ignoresSafeArea()
+            .allowsHitTesting(false)
         }
     }
 

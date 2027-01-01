@@ -87,6 +87,8 @@ struct Meeting: Codable, Identifiable, Equatable, Hashable {
     var integrations: [IntegrationType]
     var pendingActionItems: Int
     var totalActionItems: Int
+    var actionsPendingExtraction: Bool
+    var edgeColorHex: String?
 
     var parsedStartDate: Date? { DateUtils.parseISO(startedAt) }
     var parsedEndDate: Date? { DateUtils.parseISO(endedAt) }
@@ -97,6 +99,21 @@ struct Meeting: Codable, Identifiable, Equatable, Hashable {
             endedAt: parsedEndDate,
             durationSeconds: durationSeconds
         )
+    }
+
+    /// Card left-edge accent color:
+    /// - `#FF5C3A` ONLY for live (`recording`) meetings
+    /// - Cycles across blue, emerald, purple, pink, and gold for non-live meetings
+    var edgeColor: Color {
+        if status == .recording {
+            return KodaColors.edgeLive
+        }
+        if let edgeColorHex, !edgeColorHex.isEmpty, edgeColorHex.lowercased() != "#ff5c3a" {
+            return Color(hex: edgeColorHex)
+        }
+        let palette = KodaColors.nonLiveEdgePalette
+        let index = abs(id.unicodeScalars.reduce(0) { $0 + Int($1.value) }) % palette.count
+        return palette[index]
     }
 
     var isTeam: Bool {
@@ -120,6 +137,8 @@ struct Meeting: Codable, Identifiable, Equatable, Hashable {
         case integrations
         case pendingActionItems = "pending_action_items"
         case totalActionItems = "total_action_items"
+        case actionsPendingExtraction = "actions_pending_extraction"
+        case edgeColorHex = "edge_color"
     }
 
     init(
@@ -134,7 +153,9 @@ struct Meeting: Codable, Identifiable, Equatable, Hashable {
         participantsCount: Int,
         integrations: [IntegrationType],
         pendingActionItems: Int = 0,
-        totalActionItems: Int = 0
+        totalActionItems: Int = 0,
+        actionsPendingExtraction: Bool = false,
+        edgeColorHex: String? = nil
     ) {
         self.id = id
         self.title = title
@@ -148,6 +169,8 @@ struct Meeting: Codable, Identifiable, Equatable, Hashable {
         self.integrations = integrations
         self.pendingActionItems = pendingActionItems
         self.totalActionItems = totalActionItems
+        self.actionsPendingExtraction = actionsPendingExtraction
+        self.edgeColorHex = edgeColorHex
     }
 
     init(from decoder: Decoder) throws {
@@ -164,6 +187,8 @@ struct Meeting: Codable, Identifiable, Equatable, Hashable {
         integrations = try c.decodeIfPresent([IntegrationType].self, forKey: .integrations) ?? [.jira, .slack, .notes]
         pendingActionItems = try c.decodeIfPresent(Int.self, forKey: .pendingActionItems) ?? 0
         totalActionItems = try c.decodeIfPresent(Int.self, forKey: .totalActionItems) ?? pendingActionItems
+        actionsPendingExtraction = try c.decodeIfPresent(Bool.self, forKey: .actionsPendingExtraction) ?? false
+        edgeColorHex = try c.decodeIfPresent(String.self, forKey: .edgeColorHex)
     }
 
     func hash(into hasher: inout Hasher) {

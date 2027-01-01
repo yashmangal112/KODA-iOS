@@ -62,7 +62,7 @@ struct RecordView: View {
 
                             Image(systemName: isRecording ? "stop.fill" : "mic.fill")
                                 .font(.system(size: 40, weight: .semibold))
-                                .foregroundStyle(isRecording ? .white : KodaColors.orangeDark)
+                                .foregroundStyle(.white)
                         }
                     }
                     .buttonStyle(KodaPressStyle(pressedScale: 0.93))

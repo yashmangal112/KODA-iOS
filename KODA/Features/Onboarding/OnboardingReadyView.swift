@@ -53,10 +53,10 @@ struct OnboardingReadyView: View {
                             Image(systemName: "arrow.right")
                                 .font(.system(size: 16, weight: .bold))
                         }
-                        .foregroundStyle(KodaColors.orangeDark)
+                        .foregroundStyle(.white)
                         .frame(maxWidth: .infinity)
                         .frame(height: 56)
-                        .background(KodaColors.brandOrange)
+                        .background(KodaColors.orangeGradient)
                         .clipShape(RoundedRectangle(cornerRadius: KodaRadii.button))
                         .shadow(color: KodaColors.brandOrange.opacity(0.45), radius: 20)
                     }

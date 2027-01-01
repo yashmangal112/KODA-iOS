@@ -162,9 +162,13 @@ struct SettingsView: View {
                     }
                     .padding(.horizontal, KodaSpacing.pageMargin)
                     .padding(.top, 26)
+                    .frame(maxWidth: .infinity, alignment: .leading)
                 }
+                .scrollBounceBehavior(.always)
+                .frame(maxWidth: .infinity, maxHeight: .infinity)
             }
-            .background(KodaColors.background.ignoresSafeArea())
+            .frame(maxWidth: .infinity, maxHeight: .infinity)
+            .background(KodaColors.backgroundMain.ignoresSafeArea())
 
             WarningModal(
                 isPresented: $resetModalVisible,

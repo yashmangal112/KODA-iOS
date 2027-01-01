@@ -1,7 +1,6 @@
 import SwiftUI
 
-/// "My Device" section card (loading, connected, or breathing empty state with shimmer CTA) —
-/// mirrors `components/settings/MyDeviceSection.tsx`.
+/// "My Device" section card using the actual KODA pocket device image (`koda-device`).
 struct MyDeviceSection: View {
     let connectedDevice: KodaDevice?
     let isLoading: Bool
@@ -17,14 +16,14 @@ struct MyDeviceSection: View {
             Text("MY DEVICE")
                 .font(KodaFont.semiBold(11))
                 .kerning(1.8)
-                .foregroundStyle(Color(hex: "#E3BEB6"))
+                .foregroundStyle(KodaColors.muted)
 
             if isLoading {
-                RoundedRectangle(cornerRadius: 12)
-                    .fill(Color(red: 0.1, green: 0.1, blue: 0.1).opacity(0.5))
+                RoundedRectangle(cornerRadius: 16)
+                    .fill(KodaColors.card.opacity(0.6))
                     .overlay(
-                        RoundedRectangle(cornerRadius: 12)
-                            .stroke(style: StrokeStyle(lineWidth: 2, dash: [6, 5]))
+                        RoundedRectangle(cornerRadius: 16)
+                            .stroke(style: StrokeStyle(lineWidth: 1.5, dash: [6, 5]))
                             .foregroundStyle(KodaColors.brandOrange.opacity(0.35))
                     )
                     .frame(height: 140)
@@ -38,32 +37,34 @@ struct MyDeviceSection: View {
     }
 
     private func connectedCard(_ device: KodaDevice) -> some View {
-        VStack(spacing: 22) {
+        VStack(spacing: 20) {
             HStack(spacing: 16) {
                 ZStack {
-                    RoundedRectangle(cornerRadius: 10)
-                        .fill(Color.white.opacity(0.05))
+                    RoundedRectangle(cornerRadius: 12)
+                        .fill(Color.white.opacity(0.04))
                         .overlay(
-                            RoundedRectangle(cornerRadius: 10)
+                            RoundedRectangle(cornerRadius: 12)
                                 .stroke(KodaColors.border, lineWidth: 1)
                         )
-                        .frame(width: 76, height: 76)
+                        .frame(width: 74, height: 84)
 
-                    Image(systemName: "cpu.fill")
-                        .font(.system(size: 32))
-                        .foregroundStyle(KodaColors.primaryPeach)
+                    Image("koda-device")
+                        .resizable()
+                        .scaledToFit()
+                        .frame(height: 62)
+                        .shadow(color: .black.opacity(0.55), radius: 8, y: 4)
                 }
 
                 VStack(alignment: .leading, spacing: 6) {
                     Text(device.deviceName)
                         .font(KodaFont.semiBold(18))
-                        .foregroundStyle(.white)
+                        .foregroundStyle(KodaColors.onSurface)
 
                     HStack(spacing: 6) {
-                        StatusDot(size: 8, color: KodaColors.teal, pulse: true)
-                        Text("Battery \(device.batteryLevel.map { "\($0)%" } ?? "—")")
-                            .font(KodaFont.regular(14))
-                            .foregroundStyle(Color(hex: "#E3BEB6").opacity(0.8))
+                        StatusDot(size: 8, color: KodaColors.deviceGreen, pulse: true)
+                        Text("Connected · Battery \(device.batteryLevel.map { "\($0)%" } ?? "—")")
+                            .font(KodaFont.regular(13.5))
+                            .foregroundStyle(KodaColors.muted)
                     }
                 }
                 Spacer()
@@ -75,40 +76,42 @@ struct MyDeviceSection: View {
             } label: {
                 Text("Reset device")
                     .font(KodaFont.semiBold(15))
-                    .foregroundStyle(Color(red: 1.0, green: 0.35, blue: 0.35).opacity(0.95))
+                    .foregroundStyle(KodaColors.errorSoft)
                     .frame(maxWidth: .infinity)
                     .padding(.vertical, 13)
                     .overlay(
                         RoundedRectangle(cornerRadius: 12)
-                            .stroke(Color.red.opacity(0.32), lineWidth: 1)
+                            .stroke(KodaColors.danger.opacity(0.32), lineWidth: 1)
                     )
             }
             .buttonStyle(KodaPressStyle(pressedScale: 0.97))
         }
-        .padding(24)
-        .background(KodaColors.surface)
+        .padding(20)
+        .background(KodaColors.card)
         .overlay(
-            RoundedRectangle(cornerRadius: 12)
+            RoundedRectangle(cornerRadius: 16)
                 .stroke(KodaColors.border, lineWidth: 1)
         )
-        .clipShape(RoundedRectangle(cornerRadius: 12))
+        .clipShape(RoundedRectangle(cornerRadius: 16))
     }
 
     private var emptyCard: some View {
         VStack(spacing: 20) {
-            Image(systemName: "cpu")
-                .font(.system(size: 46, weight: .light))
-                .foregroundStyle(KodaColors.primaryPeach.opacity(0.35))
+            Image("koda-device")
+                .resizable()
+                .scaledToFit()
+                .frame(height: 68)
+                .opacity(0.55)
                 .offset(y: floatUp ? -6 : 0)
 
             VStack(spacing: 5) {
                 Text("No device linked")
                     .font(KodaFont.bold(18))
-                    .foregroundStyle(.white)
+                    .foregroundStyle(KodaColors.onSurface)
 
                 Text("Sync a KODA device to start capturing meetings")
                     .font(KodaFont.regular(13))
-                    .foregroundStyle(Color(hex: "#E3BEB6").opacity(0.65))
+                    .foregroundStyle(KodaColors.muted)
                     .multilineTextAlignment(.center)
                     .padding(.horizontal, 12)
             }
@@ -119,15 +122,14 @@ struct MyDeviceSection: View {
             } label: {
                 ZStack {
                     Text("Find a device")
-                        .font(KodaFont.bold(17))
-                        .foregroundStyle(KodaColors.orangeDark)
+                        .font(KodaFont.bold(16))
+                        .foregroundStyle(.white)
                         .frame(maxWidth: .infinity)
-                        .padding(.vertical, 16)
-                        .background(KodaColors.brandOrange)
+                        .padding(.vertical, 15)
+                        .background(KodaColors.orangeGradient)
 
-                    // Shimmer sweep overlay
                     LinearGradient(
-                        colors: [.clear, .white.opacity(0.18), .clear],
+                        colors: [.clear, .white.opacity(0.20), .clear],
                         startPoint: .leading,
                         endPoint: .trailing
                     )
@@ -136,20 +138,20 @@ struct MyDeviceSection: View {
                     .offset(x: shimmerOffset)
                     .allowsHitTesting(false)
                 }
-                .clipShape(RoundedRectangle(cornerRadius: 12))
-                .shadow(color: KodaColors.brandOrange.opacity(0.42), radius: 14)
+                .clipShape(RoundedRectangle(cornerRadius: 14))
+                .shadow(color: KodaColors.brandOrange.opacity(0.35), radius: 14, y: 4)
             }
             .buttonStyle(KodaPressStyle(pressedScale: 0.97))
         }
-        .padding(.vertical, 34)
+        .padding(.vertical, 32)
         .padding(.horizontal, 24)
-        .background(Color(red: 0.098, green: 0.098, blue: 0.098).opacity(0.5))
+        .background(KodaColors.card.opacity(0.65))
         .overlay(
-            RoundedRectangle(cornerRadius: 12)
-                .stroke(style: StrokeStyle(lineWidth: 2, dash: [7, 5]))
+            RoundedRectangle(cornerRadius: 16)
+                .stroke(style: StrokeStyle(lineWidth: 1.5, dash: [7, 5]))
                 .foregroundStyle(KodaColors.brandOrange.opacity(breathe ? 0.65 : 0.25))
         )
-        .clipShape(RoundedRectangle(cornerRadius: 12))
+        .clipShape(RoundedRectangle(cornerRadius: 16))
         .onAppear {
             withAnimation(.easeInOut(duration: 1.2).repeatForever(autoreverses: true)) {
                 breathe = true

@@ -170,7 +170,10 @@ struct MeetingDetailView: View {
                     }
                     .padding(.horizontal, KodaSpacing.pageMargin)
                     .padding(.top, 14)
+                    .frame(maxWidth: .infinity, alignment: .leading)
                 }
+                .scrollBounceBehavior(.always)
+                .frame(maxWidth: .infinity, maxHeight: .infinity)
             }
 
             // Bottom fade gradient + Ask KODA floating pill

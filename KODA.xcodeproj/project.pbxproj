@@ -469,11 +469,11 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 1540;
-				LastUpgradeCheck = 1540;
+				LastSwiftUpdateCheck = 1520;
+				LastUpgradeCheck = 1520;
 				TargetAttributes = {
 					C25BCD104E14BF5E6F3E4099 = {
-						CreatedOnToolsVersion = 15.4;
+						CreatedOnToolsVersion = 15.2;
 					};
 				};
 			};

@@ -156,13 +156,13 @@ struct VerifyTokenView: View {
                         Group {
                             if isLoading {
                                 KodaDotsLoader(
-                                    activeColor: isComplete ? KodaColors.buttonTextDark : KodaColors.orangeLight,
-                                    inactiveColor: isComplete ? KodaColors.orangeDark.opacity(0.35) : Color.white.opacity(0.2)
+                                    activeColor: isComplete ? Color.white : KodaColors.orangeLight,
+                                    inactiveColor: isComplete ? Color.white.opacity(0.35) : Color.white.opacity(0.2)
                                 )
                             } else {
                                 Text("Verify")
                                     .font(KodaFont.semiBold(17))
-                                    .foregroundStyle(isComplete ? KodaColors.buttonTextDark : Color(hex: "#E3BEB6").opacity(0.32))
+                                    .foregroundStyle(isComplete ? Color.white : KodaColors.onSurfaceVariantSoft)
                             }
                         }
                         .frame(maxWidth: .infinity)

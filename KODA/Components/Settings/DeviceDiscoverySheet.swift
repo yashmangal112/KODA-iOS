@@ -141,7 +141,10 @@ struct DeviceDiscoverySheet: View {
                     }
                     .padding(.horizontal, 24)
                     .padding(.bottom, 36)
+                    .frame(maxWidth: .infinity, alignment: .leading)
                 }
+                .scrollBounceBehavior(.always)
+                .frame(maxWidth: .infinity, maxHeight: .infinity)
             }
         }
         .presentationDetents([.fraction(0.86)])

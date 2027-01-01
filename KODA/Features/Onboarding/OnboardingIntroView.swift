@@ -110,10 +110,10 @@ struct OnboardingIntroView: View {
                             Image(systemName: "arrow.right")
                                 .font(.system(size: 16, weight: .bold))
                         }
-                        .foregroundStyle(KodaColors.orangeDark)
+                        .foregroundStyle(.white)
                         .frame(maxWidth: .infinity)
                         .frame(height: 58)
-                        .background(KodaColors.brandOrange)
+                        .background(KodaColors.orangeGradient)
                         .clipShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
                         .shadow(color: KodaColors.brandOrange.opacity(0.35), radius: 20)
                     }

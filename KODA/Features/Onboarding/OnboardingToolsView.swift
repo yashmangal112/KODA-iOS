@@ -68,14 +68,14 @@ struct OnboardingToolsView: View {
                                     .frame(width: 120, height: 120)
 
                                 RoundedRectangle(cornerRadius: 20)
-                                    .fill(KodaColors.brandOrange)
+                                    .fill(KodaColors.orangeGradient)
                                     .frame(width: 80, height: 80)
                                     .rotationEffect(.degrees(hubRotation))
                                     .shadow(color: KodaColors.brandOrange.opacity(0.38), radius: 18)
 
                                 Text("K")
                                     .font(KodaFont.bold(26))
-                                    .foregroundStyle(KodaColors.buttonTextDark)
+                                    .foregroundStyle(.white)
                             }
                             .frame(width: 96, height: 96)
 
@@ -119,10 +119,10 @@ struct OnboardingToolsView: View {
                             Image(systemName: "arrow.right")
                                 .font(.system(size: 16, weight: .semibold))
                         }
-                        .foregroundStyle(KodaColors.buttonTextDark)
+                        .foregroundStyle(.white)
                         .frame(maxWidth: .infinity)
                         .frame(height: 56)
-                        .background(KodaColors.brandOrange)
+                        .background(KodaColors.orangeGradient)
                         .clipShape(RoundedRectangle(cornerRadius: KodaRadii.button))
                         .shadow(color: KodaColors.brandOrange.opacity(0.32), radius: 18)
                     }

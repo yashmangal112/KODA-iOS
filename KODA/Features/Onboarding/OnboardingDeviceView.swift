@@ -79,10 +79,10 @@ struct OnboardingDeviceView: View {
                             Image(systemName: "arrow.right")
                                 .font(.system(size: 16, weight: .semibold))
                         }
-                        .foregroundStyle(KodaColors.buttonTextDark)
+                        .foregroundStyle(.white)
                         .frame(maxWidth: .infinity)
                         .frame(height: 56)
-                        .background(KodaColors.brandOrange)
+                        .background(KodaColors.orangeGradient)
                         .clipShape(RoundedRectangle(cornerRadius: KodaRadii.button))
                         .shadow(color: KodaColors.brandOrange.opacity(0.32), radius: 16)
                     }

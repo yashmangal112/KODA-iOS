@@ -19,26 +19,8 @@ struct LoginView: View {
     private let authService = AuthService()
 
     var body: some View {
-        ZStack {
-            KodaColors.background.ignoresSafeArea()
-
-            // Ambient glow orbs
-            Circle()
-                .fill(KodaColors.brandOrange.opacity(0.05))
-                .frame(width: 480, height: 480)
-                .offset(x: -140, y: -260)
-                .blur(radius: 30)
-                .allowsHitTesting(false)
-
-            Circle()
-                .fill(KodaColors.success.opacity(0.04))
-                .frame(width: 380, height: 380)
-                .offset(x: 150, y: 310)
-                .blur(radius: 30)
-                .allowsHitTesting(false)
-
-            ScrollView(showsIndicators: false) {
-                VStack(spacing: 0) {
+        ScrollView(.vertical, showsIndicators: false) {
+            VStack(spacing: 0) {
                     // Wordmark
                     VStack(spacing: 8) {
                         KodaWordmark(kodColor: KodaColors.onSurface, fontSize: 32)
@@ -106,18 +88,18 @@ struct LoginView: View {
                             Group {
                                 if isLoading {
                                     KodaDotsLoader(
-                                        activeColor: KodaColors.buttonTextDark,
-                                        inactiveColor: KodaColors.orangeDark.opacity(0.35)
+                                        activeColor: Color.white,
+                                        inactiveColor: Color.white.opacity(0.35)
                                     )
                                 } else {
                                     Text("Sign In")
                                         .font(KodaFont.semiBold(17))
-                                        .foregroundStyle(KodaColors.buttonTextDark)
+                                        .foregroundStyle(.white)
                                 }
                             }
                             .frame(maxWidth: .infinity)
                             .frame(height: 56)
-                            .background(KodaColors.brandOrange)
+                            .background(KodaColors.orangeGradient)
                             .clipShape(RoundedRectangle(cornerRadius: KodaRadii.button))
                             .shadow(color: KodaColors.brandOrange.opacity(0.32), radius: 16)
                         }
@@ -165,10 +147,29 @@ struct LoginView: View {
                     }
                     .padding(.top, 30)
                     .padding(.bottom, 24)
-                }
-                .padding(.horizontal, KodaSpacing.pageMargin)
             }
-            .scrollDismissesKeyboard(.interactively)
+            .padding(.horizontal, KodaSpacing.pageMargin)
+            .frame(maxWidth: .infinity)
+        }
+        .scrollBounceBehavior(.always)
+        .scrollDismissesKeyboard(.interactively)
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .background {
+            ZStack {
+                KodaColors.background
+                Circle()
+                    .fill(KodaColors.brandOrange.opacity(0.08))
+                    .frame(width: 420, height: 420)
+                    .offset(x: -140, y: -260)
+                    .blur(radius: 40)
+                Circle()
+                    .fill(KodaColors.deviceGreen.opacity(0.06))
+                    .frame(width: 340, height: 340)
+                    .offset(x: 150, y: 310)
+                    .blur(radius: 40)
+            }
+            .ignoresSafeArea()
+            .allowsHitTesting(false)
         }
     }
 

@@ -129,6 +129,7 @@ struct WarningModal: View {
                 .transition(.scale(scale: 0.88).combined(with: .opacity))
             }
         }
+        .allowsHitTesting(isPresented)
         .animation(.spring(response: 0.3, dampingFraction: 0.78), value: isPresented)
         .onChange(of: isPresented) { _, newValue in
             if newValue { errorMessage = nil }

@@ -5,8 +5,8 @@ import Foundation
 enum MockData {
     static let currentUser = UserProfile(
         id: "user-001",
-        name: "Marcus Thorne",
-        email: "marcus@koda.ai",
+        name: "Rahul Sharma",
+        email: "rahul@koda.ai",
         avatarUrl: nil
     )
 
@@ -68,68 +68,116 @@ enum MockData {
         return [
             Meeting(
                 id: "mtg-101",
-                title: "Q4 Hardware & Firmware Sync",
+                title: "Customer onboarding call",
                 type: .team,
                 status: .recording,
-                summary: "Reviewing OLED display integration, thermal dissipation findings, and low-power mode transition specs prior to beta launch.",
-                startedAt: iso.string(from: now.addingTimeInterval(-18 * 60)),
-                durationSeconds: 18 * 60,
-                participantsCount: 4,
+                summary: "Walking through KODA room setup, WiFi provisioning, and automated Jira/Slack action sync.",
+                startedAt: iso.string(from: now.addingTimeInterval(-492)),
+                durationSeconds: 492,
+                participantsCount: 3,
                 integrations: [.jira, .slack, .notes],
-                pendingActionItems: 3,
-                totalActionItems: 4
+                pendingActionItems: 0,
+                totalActionItems: 0,
+                edgeColorHex: "#FF5C3A"
             ),
             Meeting(
                 id: "mtg-102",
-                title: "Product Roadmap Review",
+                title: "Vendor call: display panels",
                 type: .team,
                 status: .processing,
-                summary: "Prioritizing Jira smart cache refresh, WebSocket transcript streaming polish, and enterprise SSO requirements.",
-                startedAt: iso.string(from: now.addingTimeInterval(-3 * 3600)),
-                durationSeconds: 42 * 60,
-                participantsCount: 6,
+                summary: "Comparing OLED panel brightness, power draw, and MOQ pricing for the next hardware batch.",
+                startedAt: iso.string(from: now.addingTimeInterval(-25 * 60)),
+                durationSeconds: 18 * 60,
+                participantsCount: 2,
                 integrations: [.jira, .slack],
                 pendingActionItems: 2,
-                totalActionItems: 5
+                totalActionItems: 2,
+                actionsPendingExtraction: true,
+                edgeColorHex: "#4F83F5"
             ),
             Meeting(
                 id: "mtg-103",
-                title: "Personal Founder Voice Note",
+                title: "Product roadmap sync",
+                type: .team,
+                status: .done,
+                summary: "Prioritizing Jira smart cache refresh, WebSocket transcript streaming polish, and enterprise SSO.",
+                startedAt: iso.string(from: now.addingTimeInterval(-53 * 60)),
+                durationSeconds: 24 * 60,
+                participantsCount: 3,
+                integrations: [.jira, .slack, .notes],
+                pendingActionItems: 3,
+                totalActionItems: 3,
+                edgeColorHex: "#19E3A0"
+            ),
+            Meeting(
+                id: "mtg-104",
+                title: "Board review",
+                type: .team,
+                status: .done,
+                summary: "Quarterly hardware milestone review, pilot customer retention metrics, and Q1 hiring plan.",
+                startedAt: iso.string(from: now.addingTimeInterval(-20 * 3600)),
+                durationSeconds: 52 * 60,
+                participantsCount: 3,
+                integrations: [.jira, .notes],
+                pendingActionItems: 5,
+                totalActionItems: 5,
+                edgeColorHex: "#B07AF0"
+            ),
+            Meeting(
+                id: "mtg-105",
+                title: "1:1 with Priya",
                 type: .personal,
                 status: .done,
-                summary: "Ideas for App Store launch onboarding copy, demo video pacing, and hardware packaging unboxing experience.",
-                startedAt: iso.string(from: now.addingTimeInterval(-26 * 3600)),
+                summary: "Career growth check-in, design system ownership, and iOS companion polish timeline.",
+                startedAt: iso.string(from: now.addingTimeInterval(-2 * 86_400)),
+                durationSeconds: 21 * 60,
+                participantsCount: 2,
+                integrations: [.notes],
+                pendingActionItems: 0,
+                totalActionItems: 0,
+                edgeColorHex: "#F472B6"
+            ),
+            Meeting(
+                id: "mtg-106",
+                title: "Hiring panel sync",
+                type: .team,
+                status: .done,
+                summary: "Debrief on senior embedded firmware candidates and ESP32-S3 audio pipeline experience.",
+                startedAt: iso.string(from: now.addingTimeInterval(-3 * 86_400)),
+                durationSeconds: 38 * 60,
+                participantsCount: 3,
+                integrations: [.slack, .notes],
+                pendingActionItems: 2,
+                totalActionItems: 2,
+                edgeColorHex: "#E6B73C"
+            ),
+            Meeting(
+                id: "mtg-107",
+                title: "Personal founder voice note",
+                type: .personal,
+                status: .done,
+                summary: "Ideas for App Store launch onboarding copy, demo video pacing, and unboxing experience.",
+                startedAt: iso.string(from: now.addingTimeInterval(-4 * 86_400)),
                 durationSeconds: 11 * 60 + 24,
                 participantsCount: 1,
                 integrations: [.notes],
                 pendingActionItems: 1,
-                totalActionItems: 2
+                totalActionItems: 1,
+                edgeColorHex: "#4F83F5"
             ),
             Meeting(
-                id: "mtg-104",
-                title: "Design Critique — iOS Companion",
+                id: "mtg-108",
+                title: "Supplier kickoff — Enclosure v2",
                 type: .team,
                 status: .done,
-                summary: "Refined dark-mode contrast ratios, haptic timing on the floating mic button, and Ask KODA bottom sheet detents.",
-                startedAt: iso.string(from: now.addingTimeInterval(-52 * 3600)),
-                durationSeconds: 55 * 60,
-                participantsCount: 3,
-                integrations: [.jira, .notes],
-                pendingActionItems: 0,
-                totalActionItems: 3
-            ),
-            Meeting(
-                id: "mtg-105",
-                title: "Supplier Kickoff — Enclosure v2",
-                type: .team,
-                status: .archived,
                 summary: "Discussed anodized aluminum tolerances and matte black polycarbonate prototype lead times.",
-                startedAt: iso.string(from: now.addingTimeInterval(-9 * 86_400)),
+                startedAt: iso.string(from: now.addingTimeInterval(-6 * 86_400)),
                 durationSeconds: 34 * 60,
-                participantsCount: 5,
+                participantsCount: 3,
                 integrations: [.slack],
-                pendingActionItems: 0,
-                totalActionItems: 0
+                pendingActionItems: 4,
+                totalActionItems: 4,
+                edgeColorHex: "#19E3A0"
             )
         ]
     }
