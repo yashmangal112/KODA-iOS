@@ -1,0 +1,686 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1634BB306BF66334A0202D84 /* KODAApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32C9CC92AC27A2A88C58B939 /* KODAApp.swift */; };
+		AA3F214C251447C0690FD1FC /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDF09C98D4B7019DF5C19E9D /* RootView.swift */; };
+		944038EA7A3116E71E39CF8D /* CinematicBackground.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E27025471255EC1FB26677F /* CinematicBackground.swift */; };
+		1D7B8B62EE530233C6A9F25C /* KodaDotsLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = FABBEADDB6496D8BE5986813 /* KodaDotsLoader.swift */; };
+		4DE3DBC609576E9CF1F150EA /* KodaGeometricLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EAAC8753C80D93079DD5ED6 /* KodaGeometricLoader.swift */; };
+		54435D3B1C7D7861A1B1D15F /* KodaWordmark.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EF382413FBDD7301164CE42 /* KodaWordmark.swift */; };
+		C1CFAA7A45174F05D65E8B09 /* StatusDot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C209D24D924AC007987444A /* StatusDot.swift */; };
+		AC1E97493E6C6055455EC21E /* TranscriptPollingIndicator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B2E1A6510BB7512DE3C4ECD /* TranscriptPollingIndicator.swift */; };
+		F4B1A9268D55B1DF36E654D7 /* WarningModal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0952CBAF3518C9E0D10A731E /* WarningModal.swift */; };
+		6222640B6E2CF06F1B5C0B6C /* DeviceStatusStrip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4146E48D8DDC701A3B7C3536 /* DeviceStatusStrip.swift */; };
+		8687BC8DEB315AF83C89EAF2 /* FilterPills.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6ACFC1C2BE8B42EF4A0F2D9B /* FilterPills.swift */; };
+		1EE3BA13DDCB55A11D58E969 /* MeetingCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 968FA6FB2D88D81C3A1BBD03 /* MeetingCard.swift */; };
+		00A9F295CFFE183A36493F87 /* BottomTabBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = F76F1AC8B3FAC93C5FAD595D /* BottomTabBar.swift */; };
+		6F56302D90C5D908F5700F6B /* ConnectedAppRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = A332E69A3419043AEA64C44F /* ConnectedAppRow.swift */; };
+		3DF7DCE95E7973704CD21B37 /* DeviceDiscoverySheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5A6D0D2E26B1706DFD3FD1C /* DeviceDiscoverySheet.swift */; };
+		49CC88FB5FA5F15B12E33A22 /* MyDeviceSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8814FCF2800D4D05250ADCDC /* MyDeviceSection.swift */; };
+		DB642CE02C6F49B3A9BF709F /* SettingsToggleRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E808EF217B4413E92B393C9 /* SettingsToggleRow.swift */; };
+		6D593528FE947396727B2792 /* SplashComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB7C27DC817F4638F63EAC4B /* SplashComponents.swift */; };
+		8C6A5ADB987A946FEC950D25 /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1AF95E5FFADBA406011CEFDE /* AppConfig.swift */; };
+		175B244016EC50D979B65009 /* AppRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C34FDAD3532BAC2CCDCA905 /* AppRouter.swift */; };
+		510E27F4D136BFD5AD9916FB /* AuthStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDEE8F74B964FD1B6A70AAF6 /* AuthStore.swift */; };
+		8BC03E9605D6B9780AA2CE98 /* MeetingInvalidationStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31B07547B287DC95AFC99B1D /* MeetingInvalidationStore.swift */; };
+		AB69A730F5A55202B10DD995 /* ToastManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E1B1CB0B01CF9C76773988E /* ToastManager.swift */; };
+		B4588756F651D46571045B5B /* Haptics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 876E8A90E4AE7F7E8DFD77AA /* Haptics.swift */; };
+		67E89AB9AA9240E992732157 /* KodaTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = B40B6D67FE7B7F815F66F192 /* KodaTheme.swift */; };
+		8F338F4A7593536403FAC4FB /* DateUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = E30ADA312989365E660AB0D6 /* DateUtils.swift */; };
+		B0163157399C76AAC5FDED0B /* GreetingGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9E8539A6A94FF53795C1BD8 /* GreetingGenerator.swift */; };
+		FA2F45051A49B088651FDF96 /* MockData.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDA30326288A7F3C9A4C4A23 /* MockData.swift */; };
+		D0F30DCDABD3CE65B5613F8D /* AuthComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0401BE2A16A0E86C1DF66893 /* AuthComponents.swift */; };
+		875BA632880DE4864C546A8B /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97B096AB2D790DB9802B83B2 /* LoginView.swift */; };
+		F4F9D1F91EA99D9B7D4B4301 /* RegisterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17C193A5492317FFE106A6C6 /* RegisterView.swift */; };
+		170B09D502B4B2A45D5B86B4 /* VerifyTokenView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 537A340916030981F9046E7B /* VerifyTokenView.swift */; };
+		B9DEE97529967BA8A8DB553F /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6693ABA72D6622D701FFFDE0 /* MainTabView.swift */; };
+		440EA7ED34F1D72E12BAD8D0 /* KodaChatDrawer.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7267ECDF04DE45767E1CA57 /* KodaChatDrawer.swift */; };
+		8626E040C67849E693B5F20A /* MeetingDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77F1961B29A237E1679D898E /* MeetingDetailView.swift */; };
+		E465D1D54EF6AA41B672499E /* MeetingOptionsMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35EF6AB1D6A7F8C677658B46 /* MeetingOptionsMenu.swift */; };
+		47BA77D451FCAAB9BFBFFF0D /* MeetingsHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48E4F2152A97A0490E8C4B10 /* MeetingsHomeView.swift */; };
+		F13B5D7CD50FD62BBEB90BE7 /* OnboardingDeviceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE93A759321A11C2515184B6 /* OnboardingDeviceView.swift */; };
+		A426A129108093584D4D5200 /* OnboardingIntroView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08B79B27C8266E7B1BA76CC5 /* OnboardingIntroView.swift */; };
+		B848063227BD7D5D9984FEB6 /* OnboardingReadyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4689EBF8B267111F79155516 /* OnboardingReadyView.swift */; };
+		C60B9228EE66CB3EFF29571C /* OnboardingToolsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7784439CB072C392EA6EDDE /* OnboardingToolsView.swift */; };
+		55D5ECB33B185B54274F038B /* RecordView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB94C48BA8DD8F616B551D6D /* RecordView.swift */; };
+		8AE61C1D940C74AF6303262D /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AD6DEA11E048CE87AB4E10D /* SettingsView.swift */; };
+		9DDCCB27DA3460A6F4768D85 /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01B7AAAC4B6C9BF8887082DD /* SplashView.swift */; };
+		EB31C2ED0AE0EDE47760CF40 /* AuthModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = D790662A0A60704D799ED6DF /* AuthModels.swift */; };
+		CBADCBF982EC893C8EA98B60 /* DeviceModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CC14ABD2D8A5B6053CD792D /* DeviceModels.swift */; };
+		C97623ADAFA4C01DDA07A390 /* MeetingModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6ECCAB7DC354580D65472F1C /* MeetingModels.swift */; };
+		11F3F2D448E2919C89B6B2E6 /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 662678731FE51FBF208EEF92 /* APIClient.swift */; };
+		7753A76678BD9AAECE4869BA /* APIEndpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B468091EBE8A7C5168D193E /* APIEndpoint.swift */; };
+		91BE8F2097ED9DA42A02ED54 /* APIError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B15A8963FFD1F3A0FF9869B /* APIError.swift */; };
+		9E03BE8AA73F6C1E58C8D450 /* AuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2626814644DB7EFFD9D7EB09 /* AuthService.swift */; };
+		17016858A92F156340853FC5 /* DevicesService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7097C70C53889DADCF8E88E /* DevicesService.swift */; };
+		7DBDF294DA3F18C703B9FA93 /* IntegrationsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC7138D90E1880DD3B5330F0 /* IntegrationsService.swift */; };
+		BEEFDB2FA1CF7DBFF18D84A3 /* MeetingsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24986299C74A59727A6AE9D2 /* MeetingsService.swift */; };
+		5B8AC8269198794A26DEBD69 /* RecordingsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E910FA1E3BECB9046DA57A85 /* RecordingsService.swift */; };
+		4B04C7323DE654CDBA7B7BB3 /* SocialAuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C065A79766DB08F431292901 /* SocialAuthService.swift */; };
+		8F2C92E219965703B548F894 /* KeychainService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5A56E4CEC65B3F4374AD421 /* KeychainService.swift */; };
+		79DA1008A0C6380828C95CC1 /* SessionStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C82FDFD0CC13405547F3440 /* SessionStorage.swift */; };
+		20E0A4C5CD6B7D5B4FF48A56 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AC060BCB6A034DF84702E713 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		BECA6D82252AC206745B9F66 /* KODA.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KODA.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		32C9CC92AC27A2A88C58B939 /* KODAApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KODAApp.swift; sourceTree = "<group>"; };
+		DDF09C98D4B7019DF5C19E9D /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		2E27025471255EC1FB26677F /* CinematicBackground.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CinematicBackground.swift; sourceTree = "<group>"; };
+		FABBEADDB6496D8BE5986813 /* KodaDotsLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KodaDotsLoader.swift; sourceTree = "<group>"; };
+		3EAAC8753C80D93079DD5ED6 /* KodaGeometricLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KodaGeometricLoader.swift; sourceTree = "<group>"; };
+		2EF382413FBDD7301164CE42 /* KodaWordmark.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KodaWordmark.swift; sourceTree = "<group>"; };
+		1C209D24D924AC007987444A /* StatusDot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusDot.swift; sourceTree = "<group>"; };
+		7B2E1A6510BB7512DE3C4ECD /* TranscriptPollingIndicator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranscriptPollingIndicator.swift; sourceTree = "<group>"; };
+		0952CBAF3518C9E0D10A731E /* WarningModal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WarningModal.swift; sourceTree = "<group>"; };
+		4146E48D8DDC701A3B7C3536 /* DeviceStatusStrip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceStatusStrip.swift; sourceTree = "<group>"; };
+		6ACFC1C2BE8B42EF4A0F2D9B /* FilterPills.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilterPills.swift; sourceTree = "<group>"; };
+		968FA6FB2D88D81C3A1BBD03 /* MeetingCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetingCard.swift; sourceTree = "<group>"; };
+		F76F1AC8B3FAC93C5FAD595D /* BottomTabBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BottomTabBar.swift; sourceTree = "<group>"; };
+		A332E69A3419043AEA64C44F /* ConnectedAppRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectedAppRow.swift; sourceTree = "<group>"; };
+		F5A6D0D2E26B1706DFD3FD1C /* DeviceDiscoverySheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceDiscoverySheet.swift; sourceTree = "<group>"; };
+		8814FCF2800D4D05250ADCDC /* MyDeviceSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyDeviceSection.swift; sourceTree = "<group>"; };
+		5E808EF217B4413E92B393C9 /* SettingsToggleRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsToggleRow.swift; sourceTree = "<group>"; };
+		DB7C27DC817F4638F63EAC4B /* SplashComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashComponents.swift; sourceTree = "<group>"; };
+		1AF95E5FFADBA406011CEFDE /* AppConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfig.swift; sourceTree = "<group>"; };
+		9C34FDAD3532BAC2CCDCA905 /* AppRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRouter.swift; sourceTree = "<group>"; };
+		EDEE8F74B964FD1B6A70AAF6 /* AuthStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthStore.swift; sourceTree = "<group>"; };
+		31B07547B287DC95AFC99B1D /* MeetingInvalidationStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetingInvalidationStore.swift; sourceTree = "<group>"; };
+		5E1B1CB0B01CF9C76773988E /* ToastManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToastManager.swift; sourceTree = "<group>"; };
+		876E8A90E4AE7F7E8DFD77AA /* Haptics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Haptics.swift; sourceTree = "<group>"; };
+		B40B6D67FE7B7F815F66F192 /* KodaTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KodaTheme.swift; sourceTree = "<group>"; };
+		E30ADA312989365E660AB0D6 /* DateUtils.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateUtils.swift; sourceTree = "<group>"; };
+		D9E8539A6A94FF53795C1BD8 /* GreetingGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GreetingGenerator.swift; sourceTree = "<group>"; };
+		CDA30326288A7F3C9A4C4A23 /* MockData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockData.swift; sourceTree = "<group>"; };
+		0401BE2A16A0E86C1DF66893 /* AuthComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthComponents.swift; sourceTree = "<group>"; };
+		97B096AB2D790DB9802B83B2 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		17C193A5492317FFE106A6C6 /* RegisterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterView.swift; sourceTree = "<group>"; };
+		537A340916030981F9046E7B /* VerifyTokenView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VerifyTokenView.swift; sourceTree = "<group>"; };
+		6693ABA72D6622D701FFFDE0 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		F7267ECDF04DE45767E1CA57 /* KodaChatDrawer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KodaChatDrawer.swift; sourceTree = "<group>"; };
+		77F1961B29A237E1679D898E /* MeetingDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetingDetailView.swift; sourceTree = "<group>"; };
+		35EF6AB1D6A7F8C677658B46 /* MeetingOptionsMenu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetingOptionsMenu.swift; sourceTree = "<group>"; };
+		48E4F2152A97A0490E8C4B10 /* MeetingsHomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetingsHomeView.swift; sourceTree = "<group>"; };
+		BE93A759321A11C2515184B6 /* OnboardingDeviceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingDeviceView.swift; sourceTree = "<group>"; };
+		08B79B27C8266E7B1BA76CC5 /* OnboardingIntroView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingIntroView.swift; sourceTree = "<group>"; };
+		4689EBF8B267111F79155516 /* OnboardingReadyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingReadyView.swift; sourceTree = "<group>"; };
+		C7784439CB072C392EA6EDDE /* OnboardingToolsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingToolsView.swift; sourceTree = "<group>"; };
+		FB94C48BA8DD8F616B551D6D /* RecordView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordView.swift; sourceTree = "<group>"; };
+		2AD6DEA11E048CE87AB4E10D /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		01B7AAAC4B6C9BF8887082DD /* SplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashView.swift; sourceTree = "<group>"; };
+		D790662A0A60704D799ED6DF /* AuthModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthModels.swift; sourceTree = "<group>"; };
+		4CC14ABD2D8A5B6053CD792D /* DeviceModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceModels.swift; sourceTree = "<group>"; };
+		6ECCAB7DC354580D65472F1C /* MeetingModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetingModels.swift; sourceTree = "<group>"; };
+		AC060BCB6A034DF84702E713 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		4154CA3629F835ED63B3B689 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		662678731FE51FBF208EEF92 /* APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIClient.swift; sourceTree = "<group>"; };
+		1B468091EBE8A7C5168D193E /* APIEndpoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIEndpoint.swift; sourceTree = "<group>"; };
+		1B15A8963FFD1F3A0FF9869B /* APIError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIError.swift; sourceTree = "<group>"; };
+		2626814644DB7EFFD9D7EB09 /* AuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthService.swift; sourceTree = "<group>"; };
+		B7097C70C53889DADCF8E88E /* DevicesService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DevicesService.swift; sourceTree = "<group>"; };
+		EC7138D90E1880DD3B5330F0 /* IntegrationsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntegrationsService.swift; sourceTree = "<group>"; };
+		24986299C74A59727A6AE9D2 /* MeetingsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetingsService.swift; sourceTree = "<group>"; };
+		E910FA1E3BECB9046DA57A85 /* RecordingsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingsService.swift; sourceTree = "<group>"; };
+		C065A79766DB08F431292901 /* SocialAuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SocialAuthService.swift; sourceTree = "<group>"; };
+		F5A56E4CEC65B3F4374AD421 /* KeychainService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainService.swift; sourceTree = "<group>"; };
+		9C82FDFD0CC13405547F3440 /* SessionStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionStorage.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2B343F06771C98D37668B28A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		579559BC5CC3355A37E3C0C2 = {
+			isa = PBXGroup;
+			children = (
+				32CEA583E8DB59DE409E7A74 /* KODA */,
+				A9D381CB000EDD8D7CC0BB7B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		32CEA583E8DB59DE409E7A74 /* KODA */ = {
+			isa = PBXGroup;
+			children = (
+				798A04B07FE2F6B888FAD1AC /* App */,
+				C9B3BFA97BBD2AD849EB0072 /* Components */,
+				6AB4BAB298EF4F598E842FC4 /* Core */,
+				44369D2B3701BEB1989F4B1B /* Data */,
+				D89C8C0C1B329929E40DB5BA /* Features */,
+				484D84AE8C56DB0498345DB0 /* Models */,
+				CEB4F4AFD0803B8C22DBDE4A /* Services */,
+				23BB5DBC7F6D92CF6064D80D /* Resources */,
+			);
+			path = KODA;
+			sourceTree = "<group>";
+		};
+		798A04B07FE2F6B888FAD1AC /* App */ = {
+			isa = PBXGroup;
+			children = (
+				32C9CC92AC27A2A88C58B939 /* KODAApp.swift */,
+				DDF09C98D4B7019DF5C19E9D /* RootView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		E0A9065DECC73095E378C4FE /* Common */ = {
+			isa = PBXGroup;
+			children = (
+				2E27025471255EC1FB26677F /* CinematicBackground.swift */,
+				FABBEADDB6496D8BE5986813 /* KodaDotsLoader.swift */,
+				3EAAC8753C80D93079DD5ED6 /* KodaGeometricLoader.swift */,
+				2EF382413FBDD7301164CE42 /* KodaWordmark.swift */,
+				1C209D24D924AC007987444A /* StatusDot.swift */,
+				7B2E1A6510BB7512DE3C4ECD /* TranscriptPollingIndicator.swift */,
+				0952CBAF3518C9E0D10A731E /* WarningModal.swift */,
+			);
+			path = Common;
+			sourceTree = "<group>";
+		};
+		C9B3BFA97BBD2AD849EB0072 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				E0A9065DECC73095E378C4FE /* Common */,
+				31B214DC65BE8955BA7F7336 /* Meetings */,
+				E57A475997F2865837BDB601 /* Navigation */,
+				D6EFF93883F39FDE9D959FF5 /* Settings */,
+				40E3212A527507214B75478F /* Splash */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		31B214DC65BE8955BA7F7336 /* Meetings */ = {
+			isa = PBXGroup;
+			children = (
+				4146E48D8DDC701A3B7C3536 /* DeviceStatusStrip.swift */,
+				6ACFC1C2BE8B42EF4A0F2D9B /* FilterPills.swift */,
+				968FA6FB2D88D81C3A1BBD03 /* MeetingCard.swift */,
+			);
+			path = Meetings;
+			sourceTree = "<group>";
+		};
+		E57A475997F2865837BDB601 /* Navigation */ = {
+			isa = PBXGroup;
+			children = (
+				F76F1AC8B3FAC93C5FAD595D /* BottomTabBar.swift */,
+			);
+			path = Navigation;
+			sourceTree = "<group>";
+		};
+		D6EFF93883F39FDE9D959FF5 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				A332E69A3419043AEA64C44F /* ConnectedAppRow.swift */,
+				F5A6D0D2E26B1706DFD3FD1C /* DeviceDiscoverySheet.swift */,
+				8814FCF2800D4D05250ADCDC /* MyDeviceSection.swift */,
+				5E808EF217B4413E92B393C9 /* SettingsToggleRow.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		40E3212A527507214B75478F /* Splash */ = {
+			isa = PBXGroup;
+			children = (
+				DB7C27DC817F4638F63EAC4B /* SplashComponents.swift */,
+			);
+			path = Splash;
+			sourceTree = "<group>";
+		};
+		F6B102D176542B5999A897B8 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				1AF95E5FFADBA406011CEFDE /* AppConfig.swift */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		6AB4BAB298EF4F598E842FC4 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				F6B102D176542B5999A897B8 /* Config */,
+				EF3448F9CB6674FF31A8891A /* State */,
+				C1B96566E2D4E2C7BA5837D9 /* Theme */,
+				40D211AF8224D2F2A5F3F556 /* Utilities */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		EF3448F9CB6674FF31A8891A /* State */ = {
+			isa = PBXGroup;
+			children = (
+				9C34FDAD3532BAC2CCDCA905 /* AppRouter.swift */,
+				EDEE8F74B964FD1B6A70AAF6 /* AuthStore.swift */,
+				31B07547B287DC95AFC99B1D /* MeetingInvalidationStore.swift */,
+				5E1B1CB0B01CF9C76773988E /* ToastManager.swift */,
+			);
+			path = State;
+			sourceTree = "<group>";
+		};
+		C1B96566E2D4E2C7BA5837D9 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				876E8A90E4AE7F7E8DFD77AA /* Haptics.swift */,
+				B40B6D67FE7B7F815F66F192 /* KodaTheme.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		40D211AF8224D2F2A5F3F556 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				E30ADA312989365E660AB0D6 /* DateUtils.swift */,
+				D9E8539A6A94FF53795C1BD8 /* GreetingGenerator.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		44369D2B3701BEB1989F4B1B /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				CDA30326288A7F3C9A4C4A23 /* MockData.swift */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		F7FF8EC3489FA9050870F6CB /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				0401BE2A16A0E86C1DF66893 /* AuthComponents.swift */,
+				97B096AB2D790DB9802B83B2 /* LoginView.swift */,
+				17C193A5492317FFE106A6C6 /* RegisterView.swift */,
+				537A340916030981F9046E7B /* VerifyTokenView.swift */,
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		D89C8C0C1B329929E40DB5BA /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				F7FF8EC3489FA9050870F6CB /* Auth */,
+				972B9821A13F4A255E0B49AF /* Main */,
+				375734269316B874368E1CB5 /* MeetingDetail */,
+				8634DD76C3564D9754FFC361 /* Meetings */,
+				B603E9E3888F6EACCAF0BE26 /* Onboarding */,
+				B307F96F3C1539AC54F804FC /* Record */,
+				9B9DCC90B473ADA7FC833689 /* Settings */,
+				2FBBA90F2795B50BC8289893 /* Splash */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		972B9821A13F4A255E0B49AF /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				6693ABA72D6622D701FFFDE0 /* MainTabView.swift */,
+			);
+			path = Main;
+			sourceTree = "<group>";
+		};
+		375734269316B874368E1CB5 /* MeetingDetail */ = {
+			isa = PBXGroup;
+			children = (
+				F7267ECDF04DE45767E1CA57 /* KodaChatDrawer.swift */,
+				77F1961B29A237E1679D898E /* MeetingDetailView.swift */,
+				35EF6AB1D6A7F8C677658B46 /* MeetingOptionsMenu.swift */,
+			);
+			path = MeetingDetail;
+			sourceTree = "<group>";
+		};
+		8634DD76C3564D9754FFC361 /* Meetings */ = {
+			isa = PBXGroup;
+			children = (
+				48E4F2152A97A0490E8C4B10 /* MeetingsHomeView.swift */,
+			);
+			path = Meetings;
+			sourceTree = "<group>";
+		};
+		B603E9E3888F6EACCAF0BE26 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				BE93A759321A11C2515184B6 /* OnboardingDeviceView.swift */,
+				08B79B27C8266E7B1BA76CC5 /* OnboardingIntroView.swift */,
+				4689EBF8B267111F79155516 /* OnboardingReadyView.swift */,
+				C7784439CB072C392EA6EDDE /* OnboardingToolsView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		B307F96F3C1539AC54F804FC /* Record */ = {
+			isa = PBXGroup;
+			children = (
+				FB94C48BA8DD8F616B551D6D /* RecordView.swift */,
+			);
+			path = Record;
+			sourceTree = "<group>";
+		};
+		9B9DCC90B473ADA7FC833689 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				2AD6DEA11E048CE87AB4E10D /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		2FBBA90F2795B50BC8289893 /* Splash */ = {
+			isa = PBXGroup;
+			children = (
+				01B7AAAC4B6C9BF8887082DD /* SplashView.swift */,
+			);
+			path = Splash;
+			sourceTree = "<group>";
+		};
+		484D84AE8C56DB0498345DB0 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				D790662A0A60704D799ED6DF /* AuthModels.swift */,
+				4CC14ABD2D8A5B6053CD792D /* DeviceModels.swift */,
+				6ECCAB7DC354580D65472F1C /* MeetingModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		0A030DB607B917584A80FFDC /* API */ = {
+			isa = PBXGroup;
+			children = (
+				662678731FE51FBF208EEF92 /* APIClient.swift */,
+				1B468091EBE8A7C5168D193E /* APIEndpoint.swift */,
+				1B15A8963FFD1F3A0FF9869B /* APIError.swift */,
+				2626814644DB7EFFD9D7EB09 /* AuthService.swift */,
+				B7097C70C53889DADCF8E88E /* DevicesService.swift */,
+				EC7138D90E1880DD3B5330F0 /* IntegrationsService.swift */,
+				24986299C74A59727A6AE9D2 /* MeetingsService.swift */,
+				E910FA1E3BECB9046DA57A85 /* RecordingsService.swift */,
+				C065A79766DB08F431292901 /* SocialAuthService.swift */,
+			);
+			path = API;
+			sourceTree = "<group>";
+		};
+		CEB4F4AFD0803B8C22DBDE4A /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				0A030DB607B917584A80FFDC /* API */,
+				4AA9F76D0FD0CE663ED14A9E /* Storage */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		4AA9F76D0FD0CE663ED14A9E /* Storage */ = {
+			isa = PBXGroup;
+			children = (
+				F5A56E4CEC65B3F4374AD421 /* KeychainService.swift */,
+				9C82FDFD0CC13405547F3440 /* SessionStorage.swift */,
+			);
+			path = Storage;
+			sourceTree = "<group>";
+		};
+		23BB5DBC7F6D92CF6064D80D /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				AC060BCB6A034DF84702E713 /* Assets.xcassets */,
+				4154CA3629F835ED63B3B689 /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		A9D381CB000EDD8D7CC0BB7B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BECA6D82252AC206745B9F66 /* KODA.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C25BCD104E14BF5E6F3E4099 /* KODA */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CBFC4CCC787818857DFA8EE5 /* Build configuration list for PBXNativeTarget "KODA" */;
+			buildPhases = (
+				0E07F63610430C1D4714DD5C /* Sources */,
+				2B343F06771C98D37668B28A /* Frameworks */,
+				4076D990994E1B75B09DB23A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = KODA;
+			productName = KODA;
+			productReference = BECA6D82252AC206745B9F66 /* KODA.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AF0BE273F76E12C5925DD3EE /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					C25BCD104E14BF5E6F3E4099 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = 5408BA5F6A3D694CF5EC237C /* Build configuration list for PBXProject "KODA" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 579559BC5CC3355A37E3C0C2;
+			productRefGroup = A9D381CB000EDD8D7CC0BB7B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C25BCD104E14BF5E6F3E4099 /* KODA */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4076D990994E1B75B09DB23A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				20E0A4C5CD6B7D5B4FF48A56 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0E07F63610430C1D4714DD5C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1634BB306BF66334A0202D84 /* KODAApp.swift in Sources */,
+				AA3F214C251447C0690FD1FC /* RootView.swift in Sources */,
+				944038EA7A3116E71E39CF8D /* CinematicBackground.swift in Sources */,
+				1D7B8B62EE530233C6A9F25C /* KodaDotsLoader.swift in Sources */,
+				4DE3DBC609576E9CF1F150EA /* KodaGeometricLoader.swift in Sources */,
+				54435D3B1C7D7861A1B1D15F /* KodaWordmark.swift in Sources */,
+				C1CFAA7A45174F05D65E8B09 /* StatusDot.swift in Sources */,
+				AC1E97493E6C6055455EC21E /* TranscriptPollingIndicator.swift in Sources */,
+				F4B1A9268D55B1DF36E654D7 /* WarningModal.swift in Sources */,
+				6222640B6E2CF06F1B5C0B6C /* DeviceStatusStrip.swift in Sources */,
+				8687BC8DEB315AF83C89EAF2 /* FilterPills.swift in Sources */,
+				1EE3BA13DDCB55A11D58E969 /* MeetingCard.swift in Sources */,
+				00A9F295CFFE183A36493F87 /* BottomTabBar.swift in Sources */,
+				6F56302D90C5D908F5700F6B /* ConnectedAppRow.swift in Sources */,
+				3DF7DCE95E7973704CD21B37 /* DeviceDiscoverySheet.swift in Sources */,
+				49CC88FB5FA5F15B12E33A22 /* MyDeviceSection.swift in Sources */,
+				DB642CE02C6F49B3A9BF709F /* SettingsToggleRow.swift in Sources */,
+				6D593528FE947396727B2792 /* SplashComponents.swift in Sources */,
+				8C6A5ADB987A946FEC950D25 /* AppConfig.swift in Sources */,
+				175B244016EC50D979B65009 /* AppRouter.swift in Sources */,
+				510E27F4D136BFD5AD9916FB /* AuthStore.swift in Sources */,
+				8BC03E9605D6B9780AA2CE98 /* MeetingInvalidationStore.swift in Sources */,
+				AB69A730F5A55202B10DD995 /* ToastManager.swift in Sources */,
+				B4588756F651D46571045B5B /* Haptics.swift in Sources */,
+				67E89AB9AA9240E992732157 /* KodaTheme.swift in Sources */,
+				8F338F4A7593536403FAC4FB /* DateUtils.swift in Sources */,
+				B0163157399C76AAC5FDED0B /* GreetingGenerator.swift in Sources */,
+				FA2F45051A49B088651FDF96 /* MockData.swift in Sources */,
+				D0F30DCDABD3CE65B5613F8D /* AuthComponents.swift in Sources */,
+				875BA632880DE4864C546A8B /* LoginView.swift in Sources */,
+				F4F9D1F91EA99D9B7D4B4301 /* RegisterView.swift in Sources */,
+				170B09D502B4B2A45D5B86B4 /* VerifyTokenView.swift in Sources */,
+				B9DEE97529967BA8A8DB553F /* MainTabView.swift in Sources */,
+				440EA7ED34F1D72E12BAD8D0 /* KodaChatDrawer.swift in Sources */,
+				8626E040C67849E693B5F20A /* MeetingDetailView.swift in Sources */,
+				E465D1D54EF6AA41B672499E /* MeetingOptionsMenu.swift in Sources */,
+				47BA77D451FCAAB9BFBFFF0D /* MeetingsHomeView.swift in Sources */,
+				F13B5D7CD50FD62BBEB90BE7 /* OnboardingDeviceView.swift in Sources */,
+				A426A129108093584D4D5200 /* OnboardingIntroView.swift in Sources */,
+				B848063227BD7D5D9984FEB6 /* OnboardingReadyView.swift in Sources */,
+				C60B9228EE66CB3EFF29571C /* OnboardingToolsView.swift in Sources */,
+				55D5ECB33B185B54274F038B /* RecordView.swift in Sources */,
+				8AE61C1D940C74AF6303262D /* SettingsView.swift in Sources */,
+				9DDCCB27DA3460A6F4768D85 /* SplashView.swift in Sources */,
+				EB31C2ED0AE0EDE47760CF40 /* AuthModels.swift in Sources */,
+				CBADCBF982EC893C8EA98B60 /* DeviceModels.swift in Sources */,
+				C97623ADAFA4C01DDA07A390 /* MeetingModels.swift in Sources */,
+				11F3F2D448E2919C89B6B2E6 /* APIClient.swift in Sources */,
+				7753A76678BD9AAECE4869BA /* APIEndpoint.swift in Sources */,
+				91BE8F2097ED9DA42A02ED54 /* APIError.swift in Sources */,
+				9E03BE8AA73F6C1E58C8D450 /* AuthService.swift in Sources */,
+				17016858A92F156340853FC5 /* DevicesService.swift in Sources */,
+				7DBDF294DA3F18C703B9FA93 /* IntegrationsService.swift in Sources */,
+				BEEFDB2FA1CF7DBFF18D84A3 /* MeetingsService.swift in Sources */,
+				5B8AC8269198794A26DEBD69 /* RecordingsService.swift in Sources */,
+				4B04C7323DE654CDBA7B7BB3 /* SocialAuthService.swift in Sources */,
+				8F2C92E219965703B548F894 /* KeychainService.swift in Sources */,
+				79DA1008A0C6380828C95CC1 /* SessionStorage.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		50322C638111A7D2B3BC1357 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D84C2021656B950FE5E32A18 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A8AFE555E541DC6F88A84B24 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = KODA/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.koda.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		18F5CE40C37F96E957754899 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = KODA/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.koda.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5408BA5F6A3D694CF5EC237C /* Build configuration list for PBXProject "KODA" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				50322C638111A7D2B3BC1357 /* Debug */,
+				D84C2021656B950FE5E32A18 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CBFC4CCC787818857DFA8EE5 /* Build configuration list for PBXNativeTarget "KODA" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A8AFE555E541DC6F88A84B24 /* Debug */,
+				18F5CE40C37F96E957754899 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AF0BE273F76E12C5925DD3EE /* Project object */;
+}
